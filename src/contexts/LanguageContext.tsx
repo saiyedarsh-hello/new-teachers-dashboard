@@ -209,10 +209,10 @@ const translations: Translations = {
   },
 
   // Sidebar
-  eduBoard: {
-    en: 'EduBoard',
-    hi: 'एजुकेशन बोर्ड',
-    pa: 'ਸਿੱਖਿਆ ਬੋਰਡ'
+  gyanika: {
+    en: 'Gyanika',
+    hi: 'ज्ञानिका',
+    pa: 'ਗਿਆਨਿਕਾ'
   },
 
   // General

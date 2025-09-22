@@ -35,7 +35,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab }) => {
           <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center">
             <LayoutDashboard className="h-4 w-4 text-white" />
           </div>
-          <span className="text-xl font-bold text-gray-900">{t('eduBoard')}</span>
+          <span className="text-xl font-bold text-gray-900">{t('gyanika')}</span>
         </div>
       </div>
 
